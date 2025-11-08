@@ -1,0 +1,5 @@
+{
+  "name": "Real Estate Property Analyzer",
+  "description": "An application that allows users to upload a photo of a real estate property and receive a detailed analysis using the Gemini AI model. It identifies property type, style, features, and suggests improvements.",
+  "requestFramePermissions": []
+}
